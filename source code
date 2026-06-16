@@ -1,0 +1,9 @@
+#include<stdio.h> 
+#include<stdlib.h> 
+int arr[25],i,n;
+void insert(int ele,int loc);
+void delete(int loc);
+void display();
+void main() 
+{
+    int ch,ele,loc; 
